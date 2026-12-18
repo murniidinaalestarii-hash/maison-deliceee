@@ -1,0 +1,633 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Délice Luxury Bakery & Patisserie. Temukan kelezatan kue premium dengan sentuhan elegan.">
+  <meta name="theme-color" content="#FBE8EE">
+  <title>Maison Délice | Luxury Bakery & Patisserie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-white text-stone-800 antialiased">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-pink-100">
+    <nav class="max-w-7xl mx-auto px-5 md:px-10 h-20 flex items-center justify-between">
+      <a href="#home" class="font-display text-2xl md:text-3xl font-semibold text-rose-dark">
+        Maison Délice<span class="text-rose-main">.</span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#menu" class="nav-link">Our Menu</a>
+        <a href="#offers" class="nav-link">Paket Bundling</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <a href="https://wa.me/6288291601707" target="_blank"
+        class="hidden md:inline-flex bg-rose-main text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-rose-dark transition">
+        Order Now
+      </a>
+
+      <button id="menu-btn" class="md:hidden text-rose-dark text-3xl" aria-label="Buka menu" aria-expanded="false">
+        ☰
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-pink-100 px-6 py-5">
+      <div class="flex flex-col gap-5 text-sm font-medium">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#menu" class="mobile-link">Our Menu</a>
+        <a href="#offers" class="mobile-link">Paket Bundling</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="https://wa.me/6288291601707" target="_blank" class="bg-rose-main text-white text-center py-3 rounded-full">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section min-h-screen pt-28 md:pt-24 flex items-center">
+      <div class="max-w-7xl mx-auto px-5 md:px-10 py-14 grid md:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="inline-block text-rose-dark text-xs tracking-[0.3em] font-semibold uppercase mb-6">
+            Luxury Bakery & Patisserie
+          </span>
+          <h1 class="font-display text-5xl md:text-6xl lg:text-7xl leading-tight text-rose-dark mb-6">
+            A Little Piece of <span class="italic text-rose-main">Sweetness.</span>
+          </h1>
+          <p class="text-stone-600 leading-8 max-w-lg mb-9">
+            Nikmati keindahan setiap gigitan melalui koleksi kue dan pastry premium yang dibuat dengan cinta, bahan berkualitas, dan sentuhan elegan.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#menu" class="bg-rose-main hover:bg-rose-dark text-white px-8 py-4 rounded-full text-sm font-semibold transition shadow-lg shadow-pink-200">
+              Explore Our Menu →
+            </a>
+            <a href="#about" class="border border-rose-main text-rose-dark px-8 py-4 rounded-full text-sm font-semibold hover:bg-white transition">
+              Discover More
+            </a>
+          </div>
+          <div class="flex gap-8 mt-12">
+            <div>
+              <h3 class="font-display text-3xl text-rose-dark">100%</h3>
+              <p class="text-xs text-stone-500 mt-1">Freshly Made</p>
+            </div>
+            <div>
+              <h3 class="font-display text-3xl text-rose-dark">Premium</h3>
+              <p class="text-xs text-stone-500 mt-1">Quality Ingredients</p>
+            </div>
+            <div>
+              <h3 class="font-display text-3xl text-rose-dark">Made</h3>
+              <p class="text-xs text-stone-500 mt-1">With Love</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative reveal">
+          <div class="absolute -top-5 -right-4 w-32 h-32 rounded-full bg-pink-200/60 blur-2xl"></div>
+          <div class="absolute -bottom-5 -left-5 w-40 h-40 rounded-full bg-rose-200/60 blur-2xl"></div>
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85"
+            alt="Kue ulang tahun premium Maison Délice"
+            class="relative z-10 w-full h-[430px] md:h-[560px] object-cover rounded-t-[180px] rounded-b-[35px] shadow-2xl shadow-pink-200"
+          >
+          <div class="absolute z-20 -bottom-5 left-5 md:-left-8 bg-white p-5 rounded-2xl shadow-xl max-w-[210px]">
+            <p class="font-display italic text-xl text-rose-dark">Baked with Love</p>
+            <p class="text-xs text-stone-500 mt-2">Every detail made to delight you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 md:py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-5 md:px-10 grid md:grid-cols-2 gap-14 items-center">
+        <div class="relative reveal">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85"
+            alt="Aneka pastry premium"
+            class="w-full h-[440px] object-cover rounded-3xl shadow-xl"
+          >
+          <div class="absolute -bottom-7 -right-4 md:-right-7 bg-rose-soft p-7 rounded-2xl">
+            <p class="font-display text-3xl text-rose-dark">Since 2020</p>
+            <p class="text-xs text-stone-500 mt-1">Creating Sweet Memories</p>
+          </div>
+        </div>
+
+        <div class="reveal md:pl-8">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title mt-4 mb-6">The Art of Making <span class="italic text-rose-main">Sweet Memories.</span></h2>
+          <p class="text-stone-600 leading-8 mb-5">
+            Maison Délice hadir dari kecintaan terhadap seni membuat kue. Kami percaya bahwa setiap hidangan penutup memiliki cerita dan mampu menghadirkan kebahagiaan dalam setiap momen.
+          </p>
+          <p class="text-stone-600 leading-8 mb-8">
+            Dengan bahan pilihan, proses pembuatan yang penuh perhatian, serta kreativitas dalam setiap kreasi, kami menghadirkan kue dan pastry yang tidak hanya lezat, tetapi juga memanjakan mata.
+          </p>
+
+          <div class="grid grid-cols-2 gap-5 mb-9">
+            <div class="border-l-2 border-rose-main pl-4">
+              <h3 class="font-display text-xl text-rose-dark">Our Vision</h3>
+              <p class="text-sm text-stone-500 mt-2">Menjadi bakery pilihan dengan produk berkualitas dan pengalaman istimewa.</p>
+            </div>
+            <div class="border-l-2 border-rose-main pl-4">
+              <h3 class="font-display text-xl text-rose-dark">Our Mission</h3>
+              <p class="text-sm text-stone-500 mt-2">Menghadirkan produk segar, kreatif, dan dibuat dengan sepenuh hati.</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="text-rose-dark font-semibold border-b border-rose-main pb-2 hover:text-rose-main transition">
+            Get to Know Us →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="py-24 md:py-28 bg-rose-soft">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="section-label">Our Special Selection</span>
+          <h2 class="section-title mt-4 mb-5">Our Signature <span class="italic text-rose-main">Menu.</span></h2>
+          <p class="text-stone-600 leading-7">Pilihan kreasi terbaik kami, dibuat dengan bahan premium untuk menemani momen spesialmu.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
+
+          <article class="product-card reveal">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85" alt="Strawberry shortcake" class="product-image">
+            </div>
+            <div class="pt-5">
+              <span class="text-xs tracking-widest text-rose-main uppercase">Best Seller</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-2">Strawberry Cake</h3>
+              <p class="text-sm text-stone-500 mt-2 leading-6">Lembutnya sponge cake dengan krim dan strawberry segar.</p>
+              <div class="flex items-center justify-between mt-5">
+                <span class="font-semibold text-rose-dark">Rp 85.000</span>
+                <a href="#contact" class="order-link">Order ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Chocolate cake" class="product-image">
+            </div>
+            <div class="pt-5">
+              <span class="text-xs tracking-widest text-rose-main uppercase">Signature</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-2">Chocolate Mousse</h3>
+              <p class="text-sm text-stone-500 mt-2 leading-6">Perpaduan cokelat premium dengan tekstur mousse yang lembut.</p>
+              <div class="flex items-center justify-between mt-5">
+                <span class="font-semibold text-rose-dark">Rp 95.000</span>
+                <a href="#contact" class="order-link">Order ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="French croissant" class="product-image">
+            </div>
+            <div class="pt-5">
+              <span class="text-xs tracking-widest text-rose-main uppercase">Fresh Daily</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-2">French Croissant</h3>
+              <p class="text-sm text-stone-500 mt-2 leading-6">Pastry berlapis dengan tekstur renyah di luar dan lembut di dalam.</p>
+              <div class="flex items-center justify-between mt-5">
+                <span class="font-semibold text-rose-dark">Rp 35.000</span>
+                <a href="#contact" class="order-link">Order ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="overflow-hidden rounded-2xl">
+              <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=700&q=85" alt="Macarons" class="product-image">
+            </div>
+            <div class="pt-5">
+              <span class="text-xs tracking-widest text-rose-main uppercase">Premium</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-2">Premium Macarons</h3>
+              <p class="text-sm text-stone-500 mt-2 leading-6">Macarons warna pastel dengan isian krim aneka rasa.</p>
+              <div class="flex items-center justify-between mt-5">
+                <span class="font-semibold text-rose-dark">Rp 65.000</span>
+                <a href="#contact" class="order-link">Order ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="text-center mt-14">
+          <a href="#contact" class="inline-block bg-rose-main hover:bg-rose-dark text-white px-9 py-4 rounded-full font-semibold text-sm transition">
+            Order Your Favorite Cake →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="text-center mb-14 reveal">
+          <span class="section-label">Why Maison Délice</span>
+          <h2 class="section-title mt-4">A Sweet Experience, <span class="italic text-rose-main">Made Special.</span></h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="feature-card reveal">
+            <div class="feature-icon">♡</div>
+            <h3 class="font-display text-xl text-rose-dark mb-3">Made with Love</h3>
+            <p class="text-sm text-stone-500 leading-7">Setiap produk dibuat dengan perhatian dan sepenuh hati.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">✧</div>
+            <h3 class="font-display text-xl text-rose-dark mb-3">Premium Quality</h3>
+            <p class="text-sm text-stone-500 leading-7">Menggunakan bahan pilihan untuk rasa dan kualitas terbaik.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">❀</div>
+            <h3 class="font-display text-xl text-rose-dark mb-3">Fresh Everyday</h3>
+            <p class="text-sm text-stone-500 leading-7">Kreasi bakery yang dibuat segar untuk pelanggan.</p>
+          </div>
+          <div class="feature-card reveal">
+            <div class="feature-icon">♧</div>
+            <h3 class="font-display text-xl text-rose-dark mb-3">Beautifully Crafted</h3>
+            <p class="text-sm text-stone-500 leading-7">Tampilan elegan dengan detail yang mempercantik setiap sajian.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-24 bg-rose-light">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="text-center mb-14 reveal">
+          <span class="section-label">Sweet Moments</span>
+          <h2 class="section-title mt-4">Our Beautiful <span class="italic text-rose-main">Gallery.</span></h2>
+          <p class="text-stone-500 mt-4">Keindahan kreasi yang dibuat untuk setiap momen istimewa.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <img class="gallery-image reveal" src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=85" alt="Dessert premium">
+          <img class="gallery-image reveal" src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=700&q=85" alt="Cake decoration">
+          <img class="gallery-image reveal" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85" alt="Sweet pastries">
+          <img class="gallery-image reveal" src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=700&q=85" alt="Bakery collection">
+        </div>
+      </div>
+    </section>
+
+    <!-- PAKET HEMAT BUNDLING -->
+    <section id="offers" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="section-label">Special Bundling</span>
+          <h2 class="section-title mt-4 mb-5">
+            Paket Hemat <span class="italic text-rose-main">Bundling.</span>
+          </h2>
+          <p class="text-stone-600 leading-7">
+            Nikmati kombinasi produk favorit Maison Délice dalam satu paket spesial dengan harga lebih hemat dan pilihan yang lebih lengkap.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+          <article class="product-card reveal bg-rose-light rounded-3xl overflow-hidden shadow-sm">
+            <div class="overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85" alt="Sweet Starter Bundling" class="product-image">
+            </div>
+            <div class="p-6 text-center">
+              <span class="text-xs tracking-widest text-rose-main font-bold uppercase">Paket Hemat 1</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-3">Sweet Starter</h3>
+              <p class="text-sm text-stone-500 mt-2">Pilihan manis untuk menemani waktu santai.</p>
+              <div class="text-sm text-stone-600 leading-7 mt-5">
+                <p>1 Strawberry Cake</p>
+                <p>2 French Croissants</p>
+                <p>2 Premium Macarons</p>
+              </div>
+              <p class="text-sm text-stone-400 line-through mt-5">Rp 285.000</p>
+              <p class="font-display text-3xl text-rose-dark font-bold mt-1">Rp 255.000</p>
+              <span class="inline-block bg-rose-soft text-rose-dark text-xs font-semibold px-4 py-2 rounded-full mt-3">Hemat Rp 30.000</span>
+              <a href="#contact" class="inline-block mt-6 bg-rose-main hover:bg-rose-dark text-white px-8 py-3 rounded-full text-sm font-semibold transition">Order Bundling ↗</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal bg-rose-light rounded-3xl overflow-hidden shadow-sm">
+            <div class="overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Premium Sweet Bundling" class="product-image">
+            </div>
+            <div class="p-6 text-center">
+              <span class="text-xs tracking-widest text-rose-main font-bold uppercase">Most Popular</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-3">Premium Sweet</h3>
+              <p class="text-sm text-stone-500 mt-2">Kombinasi premium untuk pencinta dessert.</p>
+              <div class="text-sm text-stone-600 leading-7 mt-5">
+                <p>1 Chocolate Mousse</p>
+                <p>2 French Croissants</p>
+                <p>4 Premium Macarons</p>
+              </div>
+              <p class="text-sm text-stone-400 line-through mt-5">Rp 425.000</p>
+              <p class="font-display text-3xl text-rose-dark font-bold mt-1">Rp 380.000</p>
+              <span class="inline-block bg-rose-soft text-rose-dark text-xs font-semibold px-4 py-2 rounded-full mt-3">Hemat Rp 45.000</span>
+              <a href="#contact" class="inline-block mt-6 bg-rose-main hover:bg-rose-dark text-white px-8 py-3 rounded-full text-sm font-semibold transition">Order Bundling ↗</a>
+            </div>
+          </article>
+
+          <article class="product-card reveal bg-rose-light rounded-3xl overflow-hidden shadow-sm">
+            <div class="overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="Luxury Celebration Bundling" class="product-image">
+            </div>
+            <div class="p-6 text-center">
+              <span class="text-xs tracking-widest text-rose-main font-bold uppercase">Best Value</span>
+              <h3 class="font-display text-2xl text-rose-dark mt-3">Luxury Celebration</h3>
+              <p class="text-sm text-stone-500 mt-2">Paket lengkap untuk berbagi momen istimewa.</p>
+              <div class="text-sm text-stone-600 leading-7 mt-5">
+                <p>1 Strawberry Cake</p>
+                <p>1 Chocolate Mousse</p>
+                <p>2 French Croissants</p>
+                <p>4 Premium Macarons</p>
+              </div>
+              <p class="text-sm text-stone-400 line-through mt-5">Rp 545.000</p>
+              <p class="font-display text-3xl text-rose-dark font-bold mt-1">Rp 495.000</p>
+              <span class="inline-block bg-rose-soft text-rose-dark text-xs font-semibold px-4 py-2 rounded-full mt-3">Hemat Rp 50.000</span>
+              <a href="#contact" class="inline-block mt-6 bg-rose-main hover:bg-rose-dark text-white px-8 py-3 rounded-full text-sm font-semibold transition">Order Bundling ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT DAN FORM PEMESANAN -->
+    <section id="contact" class="py-24 md:py-28 bg-rose-soft">
+      <div class="max-w-7xl mx-auto px-5 md:px-10">
+        <div class="grid md:grid-cols-2 gap-14 items-center">
+
+          <div class="reveal">
+            <span class="section-label">Get in Touch</span>
+            <h2 class="section-title mt-4 mb-6">Let's Make Your Day <span class="italic text-rose-main">Sweeter.</span></h2>
+            <p class="text-stone-600 leading-8 mb-9">
+              Punya pertanyaan atau ingin memesan kue untuk momen spesial? Hubungi kami. Kami siap membantu menghadirkan kebahagiaan untukmu.
+            </p>
+
+            <div class="space-y-6">
+              <div class="flex gap-4 items-center">
+                <div class="contact-icon">☎</div>
+                <div>
+                  <p class="text-xs text-stone-500">WhatsApp</p>
+                  <p class="font-semibold text-rose-dark">0882-9160-1707</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 items-center">
+                <div class="contact-icon">✉</div>
+                <div>
+                  <p class="text-xs text-stone-500">Email</p>
+                  <p class="font-semibold text-rose-dark">maisondelice@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 items-center">
+                <div class="contact-icon">⌖</div>
+                <div>
+                  <p class="text-xs text-stone-500">Location</p>
+                  <p class="font-semibold text-rose-dark">Serang, Banten, Indonesia</p>
+                </div>
+              </div>
+
+              <div class="flex gap-4 items-center">
+                <div class="contact-icon">◷</div>
+                <div>
+                  <p class="text-xs text-stone-500">Opening Hours</p>
+                  <p class="font-semibold text-rose-dark">Everyday, 09.00 – 21.00 WIB</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FORM PEMESANAN -->
+          <div class="bg-white p-7 md:p-10 rounded-3xl shadow-xl shadow-pink-100 reveal">
+            <h3 class="font-display text-3xl text-rose-dark mb-3">Form Pemesanan</h3>
+            <p class="text-sm text-stone-500 mb-7">
+              Pilih produk atau paket favoritmu. Kamu bisa memilih lebih dari satu.
+            </p>
+
+            <form id="contact-form" class="space-y-6">
+
+              <div>
+                <label for="name" class="form-label">Nama Lengkap</label>
+                <input id="name" name="name" type="text" required placeholder="Masukkan nama kamu" class="form-input">
+              </div>
+
+              <div>
+                <label for="phone" class="form-label">Nomor WhatsApp</label>
+                <input id="phone" name="phone" type="tel" required placeholder="Contoh: 088123456789" class="form-input">
+              </div>
+
+              <!-- PILIH PRODUK SATUAN -->
+              <div>
+                <h4 class="font-semibold text-rose-dark mb-3">Pilih Produk Satuan</h4>
+                <p class="text-xs text-stone-500 mb-3">Klik produk yang ingin kamu pesan.</p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Strawberry Cake" data-price="85000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Strawberry Cake</strong>
+                        <small class="block text-stone-500 mt-1">Rp 85.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Chocolate Mousse" data-price="95000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Chocolate Mousse</strong>
+                        <small class="block text-stone-500 mt-1">Rp 95.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="French Croissant" data-price="35000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">French Croissant</strong>
+                        <small class="block text-stone-500 mt-1">Rp 35.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Premium Macarons" data-price="65000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Premium Macarons</strong>
+                        <small class="block text-stone-500 mt-1">Rp 65.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                </div>
+              </div>
+
+              <!-- PILIH PAKET BUNDLING -->
+              <div>
+                <h4 class="font-semibold text-rose-dark mb-3">Pilih Paket Bundling</h4>
+                <p class="text-xs text-stone-500 mb-3">Pilih paket hemat sesuai kebutuhanmu.</p>
+
+                <div class="space-y-3">
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Sweet Starter" data-price="255000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Sweet Starter</strong>
+                        <small class="block text-stone-500 mt-1">1 Strawberry Cake, 2 Croissants, 2 Macarons</small>
+                        <small class="block font-semibold text-rose-dark mt-2">Rp 255.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Premium Sweet" data-price="380000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Premium Sweet</strong>
+                        <small class="block text-stone-500 mt-1">1 Chocolate Mousse, 2 Croissants, 4 Macarons</small>
+                        <small class="block font-semibold text-rose-dark mt-2">Rp 380.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                  <label class="relative block cursor-pointer">
+                    <input class="peer sr-only product-choice" type="checkbox" name="product" value="Luxury Celebration" data-price="495000">
+                    <span class="flex items-center justify-between gap-3 border-2 border-pink-100 rounded-2xl p-4 transition peer-checked:border-rose-main peer-checked:bg-rose-soft hover:border-rose-main">
+                      <span>
+                        <strong class="block text-sm text-rose-dark">Luxury Celebration</strong>
+                        <small class="block text-stone-500 mt-1">1 Strawberry Cake, 1 Chocolate Mousse, 2 Croissants, 4 Macarons</small>
+                        <small class="block font-semibold text-rose-dark mt-2">Rp 495.000</small>
+                      </span>
+                      <span class="w-6 h-6 shrink-0 rounded-full border border-pink-200 flex items-center justify-center text-transparent peer-checked:text-white peer-checked:bg-rose-main">✓</span>
+                    </span>
+                  </label>
+
+                </div>
+              </div>
+
+              <!-- JUMLAH SETIAP PRODUK -->
+              <div>
+                <h4 class="font-semibold text-rose-dark mb-2">Jumlah Pesanan</h4>
+                <p class="text-xs text-stone-500 mb-3">
+                  Atur jumlah masing-masing produk atau paket yang dipilih.
+                </p>
+
+                <div id="quantity-list" class="space-y-3">
+                  <p class="text-sm text-stone-400 bg-rose-light rounded-xl p-4">
+                    Belum ada produk yang dipilih.
+                  </p>
+                </div>
+              </div>
+
+              <!-- TOTAL HARGA -->
+              <div class="bg-rose-light rounded-2xl p-5">
+                <p class="text-sm text-stone-500">Total Pesanan</p>
+                <p id="order-total" class="font-display text-3xl text-rose-dark font-bold mt-1">
+                  Rp 0
+                </p>
+                <p class="text-xs text-stone-500 mt-2">
+                  Total akan dihitung berdasarkan pilihan dan jumlah pesanan.
+                </p>
+              </div>
+
+              <div>
+                <label for="date" class="form-label">Tanggal Pengambilan</label>
+                <input id="date" name="date" type="date" required class="form-input">
+              </div>
+
+              <div>
+                <label for="address" class="form-label">Alamat Pengiriman (Opsional)</label>
+                <textarea id="address" name="address" rows="2" placeholder="Masukkan alamat jika ingin dikirim..." class="form-input resize-none"></textarea>
+              </div>
+
+              <div>
+                <label for="notes" class="form-label">Catatan Tambahan (Opsional)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Contoh: tulisan pada kue, permintaan khusus, dan lainnya..." class="form-input resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="w-full bg-rose-main hover:bg-rose-dark text-white py-4 rounded-full font-semibold transition">
+                Kirim Pesanan via WhatsApp →
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#9E6178] text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-5 md:px-10">
+      <div class="grid md:grid-cols-3 gap-12 pb-12">
+
+        <div>
+          <h2 class="font-display text-3xl mb-5">Maison Délice<span class="text-pink-200">.</span></h2>
+          <p class="text-pink-100 text-sm leading-7 max-w-sm">
+            A luxury bakery and patisserie dedicated to creating beautiful and delicious moments in every bite.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-display text-xl mb-5">Quick Links</h3>
+          <div class="flex flex-col gap-3 text-sm text-pink-100">
+            <a href="#home" class="footer-link">Home</a>
+            <a href="#about" class="footer-link">About Us</a>
+            <a href="#menu" class="footer-link">Our Menu</a>
+            <a href="#offers" class="footer-link">Paket Bundling</a>
+            <a href="#gallery" class="footer-link">Gallery</a>
+            <a href="#contact" class="footer-link">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="font-display text-xl mb-5">Stay Connected</h3>
+          <p class="text-sm text-pink-100 leading-7 mb-5">Follow us and discover more sweet inspirations.</p>
+          <a href="https://www.instagram.com/" target="_blank" class="inline-block border border-pink-200 rounded-full px-6 py-3 text-sm hover:bg-white hover:text-rose-dark transition">Instagram ↗</a>
+          <a href="mailto:maisondelice@gmail.com" class="inline-block border border-pink-200 rounded-full px-6 py-3 text-sm hover:bg-white hover:text-rose-dark transition ml-2">Email ↗</a>
+        </div>
+
+      </div>
+
+      <div class="border-t border-pink-200/30 pt-7 flex flex-col md:flex-row justify-between gap-4 text-xs text-pink-100">
+        <p>© <span id="year"></span> Maison Délice by Murni Dina Lestari.</p>
+        <p>Made with ♡ and a little sweetness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/6288291601707" target="_blank" aria-label="Chat via WhatsApp" class="whatsapp-float">
+    <span>☏</span>
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-rose-main: #E8A1B5;
+  --color-rose-soft: #FBE8EE;
+  --color-rose-light: #FFF5F7;
+  --color-rose-dark: #A85F78;
+  --font-display: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display,
+h1, h2, h3 {
+  font-family: "Playfair Display", serif;
+}
+
+.hero-section {
+  background: linear-gradient(120deg, #fff5f7 0%, #fbe8ee 55%, #fff 100%);
+}
+
+.section-label {
+  color: #c77d96;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  color: #A85F78;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.2;
+}
+
+.nav-link {
+  position: relative;
+  transition: color .3s ease;
+}
+
+.nav-link:hover,
+.mobile-link:hover {
+  color: #D9829F;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -7px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #E8A1B5;
+  transition: width .3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.product-card {
+  background: white;
+  padding: 14px;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(190, 117, 143, .08);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 18px 38px rgba(190, 117, 143, .18);
+}
+
+.product-image {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.06);
+}
+
+.order-link {
+  color: #B66D87;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid #E8A1B5;
+  padding-bottom: 4px;
+  transition: color .3s ease;
+}
+
+.order-link:hover {
+  color: #81445C;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 32px 20px;
+  border-radius: 20px;
+  background: #FFF5F7;
+  transition: transform .3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-7px);
+}
+
+.feature-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  background: white;
+  color: #D9829F;
+  border-radius: 50%;
+  font-size: 29px;
+}
+
+.gallery-image {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 18px;
+  transition: transform .4s ease, box-shadow .4s ease;
+}
+
+.gallery-image:hover {
+  transform: scale(1.035);
+  box-shadow: 0 12px 30px rgba(190, 117, 143, .2);
+}
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: white;
+  color: #B66D87;
+  font-size: 23px;
+}
+
+.form-label {
+  display: block;
+  color: #805567;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.form-input {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #F0D6DF;
+  border-radius: 12px;
+  outline: none;
+  font-size: 14px;
+  color: #57424B;
+  background: #FFFAFB;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+.form-input:focus {
+  border-color: #D9829F;
+  box-shadow: 0 0 0 3px rgba(232, 161, 181, .16);
+}
+
+.form-input::placeholder {
+  color: #B8A2AA;
+}
+
+.footer-link {
+  transition: padding .3s ease, color .3s ease;
+}
+
+.footer-link:hover {
+  padding-left: 6px;
+  color: white;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 40;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #25D366;
+  color: white;
+  font-size: 30px;
+  box-shadow: 0 6px 22px rgba(37, 211, 102, .3);
+  transition: transform .3s ease;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  .hero-section {
+    padding-bottom: 45px;
+  }
+
+  .hero-section img {
+    height: 390px;
+  }
+
+  .product-image {
+    height: 190px;
+  }
+
+  .gallery-image {
+    height: 190px;
+  }
+
+  .whatsapp-float {
+    right: 17px;
+    bottom: 17px;
+    width: 52px;
+    height: 52px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

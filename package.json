@@ -1,0 +1,28 @@
+
+{
+  "name": "maison-delice",
+  "version": "1.0.0",
+  "description": "Luxury Bakery and Patisserie Website",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [
+    "bakery",
+    "patisserie",
+    "website"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "gh-pages": "^6.3.0"
+  }
+}
